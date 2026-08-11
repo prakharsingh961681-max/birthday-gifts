@@ -27,14 +27,15 @@
     "Your curiosity about everything",
   ];
 
-  const GALLERY = [
-    { seed: "betu-1", cap: "that one day" },
-    { seed: "betu-2", cap: "just us being us" },
-    { seed: "betu-3", cap: "the laugh I love" },
-    { seed: "betu-4", cap: "a quiet moment" },
-    { seed: "betu-5", cap: "somewhere, sometime" },
-    { seed: "betu-6", cap: "a memory worth keeping" },
-  ];
+const GALLERY = [
+    { file: "71A53EAC-695E-4E18-9ED0-0A701FC4A2D7.jpg", cap: "that one day ❤️" },
+    { file: "Snapchat-1279979639.jpg", cap: "just us being us ✨" },
+    { file: "Snapchat-1431147838.jpg", cap: "one of my favourite memories 🤍" },
+    { file: "Snapchat-1532617405.jpg", cap: "that smile 🌷" },
+    { file: "Snapchat-2042107311.jpg", cap: "a moment worth keeping 💫" },
+    { file: "Snapchat-917362956.jpg", cap: "somewhere, sometime 🫶" },
+    { file: "Snapchat-962685883.jpg", cap: "a memory I'll always keep ❤️" },
+];
 
   const ENVELOPE_NOTES = [
     "You deserve happiness.", "Never stop smiling.", "You make people's lives brighter.",
@@ -635,13 +636,13 @@
   function buildGallery() {
     const grid = $("#galleryGrid");
     GALLERY.forEach((photo, i) => {
-      const url = `https://picsum.photos/seed/${photo.seed}/500/620`;
+      const url = `./${photo.file}`;
       const fig = document.createElement("div");
       fig.className = "polaroid";
       fig.style.setProperty("--rot", (Math.random() * 8 - 4) + "deg");
       fig.setAttribute("data-aos", "fade-up");
       fig.setAttribute("data-aos-delay", String((i % 6) * 70));
-      fig.innerHTML = `<div class="polaroid__frame"><img src="${url}" alt="Placeholder photo — replace with a real memory" decoding="async"></div><p class="polaroid__cap">${photo.cap}</p>`;
+      fig.innerHTML = `<div class="polaroid__frame"><img src="${url}" alt="${photo.cap}" decoding="async"></div><p class="polaroid__cap">${photo.cap}</p>`;
       fig.addEventListener("click", () => openLightbox(url, photo.cap));
       fig.addEventListener("mouseenter", () => spawnSparkles(fig));
       grid.appendChild(fig);
