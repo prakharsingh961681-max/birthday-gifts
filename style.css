@@ -506,8 +506,26 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
   transform: rotate(var(--rot, 0deg));
 }
 .polaroid:hover{ transform: rotate(0deg) translateY(-10px) scale(1.04); box-shadow: 0 26px 60px rgba(0,0,0,0.6), 0 0 34px rgba(177,18,38,.35); z-index:3; }
-.polaroid__frame{ overflow:hidden; border-radius:2px; }
-.polaroid img{ width:100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 2px; display:block; transition: transform .6s var(--ease-luxury); }
+.polaroid__frame{
+  overflow:hidden;
+  border-radius:2px;
+  width:100%;
+  height:260px;
+  background:#eee;
+}
+
+.polaroid img{
+  width:100%;
+  height:100%;
+  min-height:260px;
+  object-fit:cover;
+  object-position:center;
+  border-radius:2px;
+  display:block !important;
+  opacity:1 !important;
+  visibility:visible !important;
+  transition:transform .6s var(--ease-luxury);
+}
 .polaroid:hover img{ transform: scale(1.09); }
 .polaroid__cap{ font-family: var(--font-script); font-size: 1.15rem; color: var(--ink); text-align:center; margin-top:.5rem; }
 
@@ -640,3 +658,13 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible{
   .letter{ padding: 2.2rem 1.4rem; }
 }
 
+@media (max-width: 640px){
+  .polaroid__frame{
+    height:240px;
+  }
+
+  .polaroid img{
+    height:240px;
+    min-height:240px;
+  }
+}
