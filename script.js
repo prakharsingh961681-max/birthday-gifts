@@ -640,8 +640,6 @@ const GALLERY = [
       const fig = document.createElement("div");
       fig.className = "polaroid";
       fig.style.setProperty("--rot", (Math.random() * 8 - 4) + "deg");
-      fig.setAttribute("data-aos", "fade-up");
-      fig.setAttribute("data-aos-delay", String((i % 6) * 70));
       fig.innerHTML = `<div class="polaroid__frame"><img src="${url}" alt="${photo.cap}" decoding="async"></div><p class="polaroid__cap">${photo.cap}</p>`;
       fig.addEventListener("click", () => openLightbox(url, photo.cap));
       fig.addEventListener("mouseenter", () => spawnSparkles(fig));
