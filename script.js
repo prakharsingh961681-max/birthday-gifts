@@ -28,13 +28,13 @@
   ];
 
 const GALLERY = [
-    { file: "71A53EAC-695E-4E18-9ED0-0A701FC4A2D7.jpg", cap: "that one day ❤️" },
-    { file: "Snapchat-1279979639.jpg", cap: "just us being us ✨" },
-    { file: "Snapchat-1431147838.jpg", cap: "one of my favourite memories 🤍" },
-    { file: "Snapchat-1532617405.jpg", cap: "that smile 🌷" },
+    { file: "71A53EAC-695E-4E18-9ED0-0A701FC4A2D7.jpg", cap: " that one childish pic ❤️" },
+    { file: "Snapchat-1279979639.jpg", cap: "serious looks  ✨" },
+    { file: "Snapchat-1431147838.jpg", cap: "cutie smile 🤍" },
+    { file: "Snapchat-1532617405.jpg", cap: "crazy back pose hehe  🌷" },
     { file: "Snapchat-2042107311.jpg", cap: "a moment worth keeping 💫" },
     { file: "Snapchat-917362956.jpg", cap: "somewhere, sometime 🫶" },
-    { file: "Snapchat-962685883.jpg", cap: "a memory I'll always keep ❤️" },
+    { file: "Snapchat-962685883.jpg", cap: " a pic I'll always keep ❤️" },
 ];
 
   const ENVELOPE_NOTES = [
